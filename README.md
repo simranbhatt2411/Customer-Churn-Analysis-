@@ -6,7 +6,7 @@ The analysis includes data cleaning, exploratory data analysis (EDA), and visual
 
 🗂️ Dataset
 
-The dataset used is Customer Churn.csv, which contains customer-level information such as demographics, account details, service subscriptions, and churn status.
+The dataset used is 50k+ records Customer Churn.csv, which contains customer-level information such as demographics, account details, service subscriptions, and churn status.
 
 Key Columns
 
